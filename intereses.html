@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Intereses | Perfil Creativo</title>
+    <style>
+        :root {
+            --principal: #7b2cbf;
+            --fondo: #f8f9fa;
+            --texto: #333;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--fondo);
+            color: var(--texto);
+            margin: 0;
+            padding: 2rem;
+        }
+
+        .header-simple {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .interest-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .interest-item {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            width: 280px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            border-top: 4px solid var(--principal);
+        }
+
+        .interest-item:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 { color: var(--principal); margin-top: 0; }
+        p { font-size: 0.95rem; line-height: 1.5; color: #555; }
+
+        .tag {
+            background: #e0d1ff;
+            color: var(--principal);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-simple">
+        <h1>Áreas de Interés</h1>
+        <p>Lo que me inspira a crear y aprender cada día.</p>
+    </div>
+
+    <div class="interest-container">
+        <div class="interest-item">
+            <span class="tag">Visual</span>
+            <h2>Fotografia</h2>
+            <p>La fotografia en general, cubrir eventos, explorar mi estilo, todo eso</p>
+        </div>
+
+        <div class="interest-item">
+            <span class="tag">Audiovisual</span>
+            <h2>Narrativa Audiovisual</h2>
+            <p>El sentimiento que se puede llegar a comunicar por medio de un video, de una imagen, de un audio</p>
+        </div>
+
+        <div class="interest-item">
+            <span class="tag">MundoMotor</span>
+            <h2>Autos</h2>
+            <p>Todo lo relacionado con el mundo de los autos, en especial las carreras de las categorias rally y lemans</p>
+        </div>
+
+        <div class="interest-item">
+            <span class="tag">Art</span>
+            <h2>Dibujo</h2>
+            <p>Me encanta el dibujo, en especial el dibujo semirealista</p>
+        </div>
+    </div>
+<p><a href="index.html">INICIO</a>
+</body>
+</html>

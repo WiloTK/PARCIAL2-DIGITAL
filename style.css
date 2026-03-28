@@ -1,0 +1,76 @@
+/* Configuración General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografía personalizada */
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+h1 {
+    color: #4a148c; /* Estilo para el título principal */
+    text-align: center;
+    border-bottom: 2px solid #4a148c;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #6a1b9a; /* Estilo para subtítulos */
+    margin-top: 25px;
+}
+
+/* Estilo de Hipervínculos */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Imágenes */
+.perfil-img {
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+    border: 3px solid #6a1b9a;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilo para la Tabla (Página 2) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.resaltado {
+    background-color: #e1bee7; /* Formato especial para casillas */
+    font-weight: bold;
+}
+
+/* Estilo Formulario (Página 4) */
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    max-width: 400px;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
